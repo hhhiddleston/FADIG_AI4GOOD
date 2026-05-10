@@ -1,4 +1,4 @@
-This is the repo for the code of our NeurIPS submission 19043.
+This is the repo for the code of our AI4GOOD submission 238.
 
 ### An example script to run the code:
 
